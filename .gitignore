@@ -14,3 +14,12 @@ yarn-error.log*
 .env
 .env.local
 .env.*.local
+
+*.tsbuildinfo
+
+# Real student and staff records
+College_Data/
+
+# Kept locally only: old screenshots and notes on the previous version
+Polling_pics/
+docs/

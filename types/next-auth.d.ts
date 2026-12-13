@@ -1,31 +1,18 @@
-import NextAuth from 'next-auth'
+import type { Role } from '@/types'
 
 declare module 'next-auth' {
   interface Session {
     user: {
-      id: string
       name?: string | null
       email?: string | null
       image?: string | null
-      role?: string
-      reg_no?: string
-      department?: string
-      section?: string
-      class_id?: number
-      isValid?: boolean
+      role?: Role
     }
   }
+}
 
-  interface User {
-    id: string
-    name?: string | null
-    email?: string | null
-    image?: string | null
-    role?: string
-    reg_no?: string
-    department?: string
-    section?: string
-    class_id?: number
-    isValid?: boolean
+declare module 'next-auth/jwt' {
+  interface JWT {
+    role?: Role
   }
 }
